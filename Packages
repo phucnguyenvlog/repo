@@ -1,3 +1,54 @@
+Package: me.lululab.libvlc
+Version: 4.0.0
+Architecture: iphoneos-arm
+Maintainer: lululab
+Conflicts: org.videolan.vlckit
+Replaces: org.videolan.vlckit
+Filename: kho-phu-12/me.lululab.libvlc_4.0.0_iphoneos-arm.deb
+Size: 3991570
+MD5sum: c95a10d57ea148bb7d2d77beb983ddab
+SHA1: b10ba588397fd658615bd2f988739531683d7165
+SHA256: f36260ae6ea3ac09e8cdbed858c8b31751b67a61f3c6c53332b5a512df3eab21
+Section: Libraries
+Description: The video engine behind lululab apps, built on VLC. Installed automatically when an app needs it.
+Author: lululab
+Name: libvlc
+
+Package: me.lululab.prefs
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: lululab
+Installed-Size: 264
+Depends: preferenceloader
+Filename: kho-phu-12/me.lululab.prefs_1.0.0_iphoneos-arm.deb
+Size: 205426
+MD5sum: 23ab9833063e4c59aec1adb22cf0eade
+SHA1: 8d16c6b0739f1aeec5e071a2512ecb0f318939c4
+SHA256: 91080a7297047d8e496f3b8ca19e528a31bbbd6655fcc36efedc1af40fdd9c83
+Section: Tweaks
+Description: All your lululab tweak settings in one place in Settings. Installed automatically with your first lululab package.
+Author: lululab
+Name: Lululab Settings
+
+Package: me.lululab.stbridge
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: lululab
+Installed-Size: 136
+Depends: firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), applist, me.lululab.prefs, libssl3 (>= 3.0.0)
+Conflicts: com.skyglow.tlsfix, com.tlsfix, cy+cpu.arm64
+Filename: kho-phu-12/me.lululab.stbridge_1.0.0_iphoneos-arm.deb
+Size: 29994
+MD5sum: 27a62b5c91e797666d35b7b2156eab6c
+SHA1: 02f7084230380bfe5dedbdb228c62b58c699667a
+SHA256: 4bf1c9986abbbb30bdf0a1cfd1dce5ed025a6b997ae6d02db72d2d226dae5d82
+Section: Tweaks
+Description: Get your apps back online. Apps that stopped connecting to their servers work again, and you choose which ones use it in Settings > lululab.
+Author: lululab
+Name: Secure Bridge
+
+
+
 Package: com.samcejko.tikieplus
 Version: 0.5.1
 Architecture: iphoneos-arm
@@ -109327,4 +109378,5 @@ Section: Tweak
 Description: Fix login the AppStore for iOS 5 and older
 Author: nekokawa
 Name: StoreLoginFix
+
 
