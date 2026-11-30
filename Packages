@@ -1,3 +1,217 @@
+Package: vn.caominh.repo-icons
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Repo CaoMinh178 <https://repo.caominh.net/>
+Installed-Size: 375
+Filename: kho-phu-12/vn.caominh.repo-icons_1.1_iphoneos-arm.deb
+Size: 361478
+MD5sum: ffcb9adb86369e97931e1fee496ac997
+SHA1: 3627abab7b8e9fc528761b714cee3f7a52d23370
+SHA256: 4ded23264e973fefc4663325aa4f513b6455896d930ce007802509e26372ca34
+Section: Repositories
+Homepage: https://repo.caominh.net/
+Description: Bieu tuong cac goi cua Repo CaoMinh178, de Cydia hien bieu tuong trong danh sach goi (ca khi chua cai goi).
+Author: Repo CaoMinh178 <https://repo.caominh.net/>
+Icon: file:///Library/RepoCaoMinh178/icons/vn.caominh.repo-icons.png
+Name: Repo CaoMinh178 - Bieu tuong
+
+Package: vn.caominh.repo-keyring
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Repo CaoMinh178 <https://repo.caominh.net/>
+Installed-Size: 1
+Depends: vn.caominh.repo-icons
+Filename: kho-phu-12/vn.caominh.repo-keyring_1.1_iphoneos-arm.deb
+Size: 1746
+MD5sum: bdfd7261243edf3b424bfe41f96136d3
+SHA1: b4b40cc1b8ee9da10c17a31ab6c61435bfed118a
+SHA256: b05ef52b6bec490cb56eb46ef2944ea4f6320c083de92ff3e4c1ec27bdf5edec
+Section: Repositories
+Homepage: https://repo.caominh.net/
+Description: Khoa ky cua nguon Repo CaoMinh178 (repo.caominh.net). Cai goi nay de Cydia tin nguon, het bao NO_PUBKEY khi lam moi. Kem goi bieu tuong de Cydia hien bieu tuong cac goi cua nguon.
+Author: Repo CaoMinh178 <https://repo.caominh.net/>
+Icon: file:///Library/RepoCaoMinh178/icons/vn.caominh.repo-keyring.png
+Name: Repo CaoMinh178 - Khoa ky nguon
+
+Package: vn.conbangtv.float
+Version: 0.3.0
+Architecture: iphoneos-arm
+Maintainer: Côn Bằng TV Legacy
+Installed-Size: 76
+Depends: mobilesubstrate, firmware (>= 6.0), vn.conbangtv.legacy (>= 0.5.10)
+Filename: kho-phu-12/vn.conbangtv.float_0.3.0_iphoneos-arm.deb
+Size: 17258
+MD5sum: 02e8465326a47bd6e8ab0d9aebcab0f7
+SHA1: 421ffc9ad906e4e40019bb5360a56d87300b4f8e
+SHA256: d0a4b3fc54274f638760870ac7d250be2c7e7da66f66bccd982c4cf314f4766f
+Section: Tweaks
+Homepage: https://conbangtvlegacy.github.io/
+Description: Hinh trong hinh cho Con Bang TV Legacy tren iOS 6 va iOS 8: dang xem phim / kenh, bam "Hinh noi" - video thanh khung nho noi tren man hinh chinh va app khac (cham hai lan de doi co). Can khoi dong lai SpringBoard sau khi cai.
+Author: Côn Bằng TV Legacy
+Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
+Name: Côn Bằng TV Legacy — Hình nổi
+
+Package: vn.conbangtv.legacy
+Version: 0.6.7
+Architecture: iphoneos-arm
+Maintainer: Côn Bằng TV Legacy
+Installed-Size: 13512
+Depends: firmware (>= 5.0), uikittools
+Filename: kho-phu-12/vn.conbangtv.legacy_0.6.7_iphoneos-arm.deb
+Size: 6707204
+MD5sum: 29ea8250007c6824c526bfcddf4fce61
+SHA1: fe8226192173d4fb3dcc81a96ac1e7295a215983
+SHA256: 1d7b1c49e7ec07e5ce0d4c1154805283282d7db8e0afccc0ff3fe09e3cbd5caf
+Section: Multimedia
+Homepage: https://repo.caominh.net/conbangtv/
+Description: Xem phim tu nhieu trang phim, gom ve mot trang chu - Con Bang TV cho iPhone / iPad iOS 5 / iOS 6. Tu cap nhat, dong bo voi tivi.
+Author: Côn Bằng TV Legacy
+Depiction: https://conbangtvlegacy.github.io/repo/depiction.html
+Icon: file:///Applications/ConBangTV.app/Icon@2x.png
+Name: Côn Bằng TV Legacy
+
+Package: vn.glass6.tweak
+Version: 1.0.8
+Architecture: iphoneos-arm
+Maintainer: Glass 6
+Installed-Size: 4416
+Depends: firmware (>= 6.0), firmware (<< 7.0), mobilesubstrate, preferenceloader
+Filename: kho-phu-12/vn.glass6.tweak_1.0.8_iphoneos-arm.deb
+Size: 2048722
+MD5sum: ca759ab89117c0c2cdec8b80d9721382
+SHA1: ff25941b937141225c18dd901d709530ee3e06e9
+SHA256: 21bf40f7773d1a04e801bee75bdfa7c22ecca12986eef57b9ded26ad5ddfb77e
+Section: Tweaks
+Description: Giao dien Liquid Glass (kieu iPadOS 26 / iOS 26) cho iOS 6: kinh trong, che do sang / toi, tinh chinh dich vu he thong. Chi chay tren iPad mini 1, iPad 4 va iPhone 5 (iOS 6); may khac khong bi thay doi gi. Can khoi dong lai SpringBoard sau khi cai.
+Author: Glass 6
+Icon: file:///Library/PreferenceLoader/Preferences/Glass6@2x.png
+Name: Glass 6
+
+Package: vn.grambook.app
+Version: 1.0.5
+Architecture: iphoneos-arm
+Maintainer: GramBook
+Installed-Size: 7836
+Depends: firmware (>= 5.0)
+Filename: kho-phu-12/vn.grambook.app_1.0.5_iphoneos-arm.deb
+Size: 3700090
+MD5sum: 27b5d5a952f35e9d4e43060730118719
+SHA1: 1b9b5044ac1dd809b07d215c7e0148ea28c499ee
+SHA256: 9392ffbcbd7dd525ddd0e88da9805cca27b9d001671e47073b2262c200062c86
+Section: Ebooks
+Description: Doc sach / ebook luu tren Telegram cho iOS 5 / 6: EPUB, MOBI, AZW3, lat trang cong, giao dien toi (khong chinh thuc)
+Author: GramBook
+Icon: file:///Applications/GramBook.app/Icon@2x.png
+Name: GramBook
+
+Package: vn.grammini.app
+Version: 2.0.12
+Architecture: iphoneos-arm
+Maintainer: GramMini
+Installed-Size: 13040
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: kho-phu-12/vn.grammini.app_2.0.12_iphoneos-arm.deb
+Size: 6371740
+MD5sum: 353717bf589f1c305b2796536e94edd6
+SHA1: b020b788a5ba6250a4db3d8acdd39dfb6dc9f74b
+SHA256: 3474a5e2a344786b17a08d0512fb46ad854436934cd0ca182f7f098aefb72799
+Section: Social
+Description: Nhan tin Telegram tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dung Telegram API). Co MTProxy, goi thoai.
+Author: GramMini
+Icon: file:///Applications/GramMini.app/Icon@2x.png
+Name: GramMini
+
+Package: vn.grammusic.app
+Version: 1.0.8
+Architecture: iphoneos-arm
+Maintainer: GramMusic
+Installed-Size: 7244
+Depends: firmware (>= 5.0), mobilesubstrate, preferenceloader
+Filename: kho-phu-12/vn.grammusic.app_1.0.8_iphoneos-arm.deb
+Size: 3302432
+MD5sum: 9c84e245642ffbe95e9d2d4f4457beac
+SHA1: ab9c84798c8fc8d933ff9368e27da0e571fedf4c
+SHA256: 5279ae559a7001566226fb55bf513138833e15f7765d01beaf2a9b3f10088341
+Section: Multimedia
+Description: Nghe nhac Telegram tren iOS 5 / 6: FLAC, loi bai hat, dieu khien tren man hinh khoa (khong chinh thuc)
+Author: GramMusic
+Icon: file:///Applications/GramMusic.app/Icon@2x.png
+Name: GramMusic
+
+Package: vn.roza.app
+Version: 1.6.4
+Architecture: iphoneos-arm
+Maintainer: Roza
+Installed-Size: 8616
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: kho-phu-12/vn.roza.app_1.6.4_iphoneos-arm.deb
+Size: 4717960
+MD5sum: 3cd1797fa458138fc68a0ca40d3c3b72
+SHA1: 547d8bd021cd5966cb1001e22558319f8a691e19
+SHA256: f202cfa6f06afd56a1a9cfaaeba75ed92f80b7b59192f819e5d624ab94540182
+Section: Social
+Description: Nhan tin Zalo tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dang nhap nhu Zalo Web).
+Author: Roza
+Icon: file:///Applications/Roza.app/Icon@2x.png
+Name: Roza
+
+Package: vn.smartcharge.tweak
+Version: 1.1.3
+Architecture: iphoneos-arm
+Maintainer: SmartCharge
+Installed-Size: 1476
+Depends: firmware (>= 6.0), preferenceloader, mobilesubstrate
+Filename: kho-phu-12/vn.smartcharge.tweak_1.1.3_iphoneos-arm.deb
+Size: 598422
+MD5sum: 65c038753bc20b95a240f67664c68599
+SHA1: a4b3f1fa616ef9f5a741698734bc97ec080c75dd
+SHA256: 4fd64a1d8dc429b6ba2c330b4e33ccfbfea163861ac2db9c81341062cd94df0a
+Section: Tweaks
+Description: Giới hạn mức sạc, pin nghỉ khi cắm sạc (máy chạy thẳng bằng nguồn sạc), lịch xả pin ngày / tuần / tháng. Charge limit, battery rests while plugged in, scheduled discharges. iOS 6.
+Author: SmartCharge
+Icon: file:///Library/PreferenceBundles/SmartChargePrefs.bundle/SmartCharge@2x.png
+Name: SmartCharge
+
+Package: vn.tubemini.float
+Version: 0.8.0
+Architecture: iphoneos-arm
+Maintainer: TubeMini <https://github.com/TubeMini>
+Installed-Size: 76
+Depends: mobilesubstrate, firmware (>= 6.0), vn.tubemini.io (>= 0.8.0)
+Filename: kho-phu-12/vn.tubemini.float_0.8.0_iphoneos-arm.deb
+Size: 16548
+MD5sum: ebfa17930cf4390a3ceaec913deaba5c
+SHA1: 5a3fd9ab10ef5178acc5cd019c36c1a1c96c9cbc
+SHA256: 87a962b516aa76c332364cef2a9169e8a3b003182468c38a0a273d0830604998
+Section: Tweaks
+Homepage: https://tubemini.github.io/
+Description: Hinh trong hinh (PiP) cho TubeMini tren iOS 6 - 8: dang xem video, bam "Hinh noi" - video thanh khung nho noi tren man hinh chinh va app khac. Cham khung de mo lai TubeMini, cham hai lan de doi co. SpringBoard khoi dong lai sau khi cai.
+Author: TubeMini <https://github.com/TubeMini>
+Depiction: https://tubemini.github.io/cydia/depiction/
+Icon: https://tubemini.github.io/cydia/icon.png
+Name: TubeMini - Hình nổi
+
+Package: vn.tubemini.io
+Version: 1.4.0
+Architecture: iphoneos-arm
+Maintainer: TubeMini <https://github.com/TubeMini>
+Installed-Size: 1832
+Depends: firmware (>= 5.0)
+Filename: kho-phu-12/vn.tubemini.io_1.4.0_iphoneos-arm.deb
+Size: 886568
+MD5sum: b02cf1b1d0361abe060fadbda2d58456
+SHA1: da9f6751b2881b95354b040d4fba78e73fbb0d5e
+SHA256: 726dfb75818fda9108df31be949d36ac3e3ca4024891f5ceeb0e9c0eda9fbdbe
+Section: Multimedia
+Homepage: https://repo.caominh.net/tubemini/
+Description: Ung dung YouTube cho iPad va iPhone iOS 5 - 8. Dang ky dia chi may chu qua bot Telegram @tube_mini_bot.
+Author: TubeMini <https://github.com/TubeMini>
+Depiction: https://tubemini.github.io/cydia/depiction/
+Icon: file:///Applications/TubeMini.app/Icon-114.png
+Name: TubeMini
+
+
+
 Package: me.lululab.libvlc
 Version: 4.0.0
 Architecture: iphoneos-arm
@@ -109378,5 +109592,6 @@ Section: Tweak
 Description: Fix login the AppStore for iOS 5 and older
 Author: nekokawa
 Name: StoreLoginFix
+
 
 
