@@ -1,4 +1,21 @@
 Package: vn.appstore.revived
+Version: 3.2-14
+Architecture: iphoneos-arm
+Maintainer: phucnguyenvlog
+Installed-Size: 24960
+Filename: kho-phu-12/AppStoreVn_Cloud_24_7v12.deb
+Size: 21683528
+MD5sum: 12c347bfaa4f98ac435c6db6f10d5cb8
+SHA1: 399e689557a247f3b2ddf629533709485b68f172
+SHA256: 081078598a1bf8f3ac135a159629430d548c550a61c500daa9a1fd6d6d4f36c6
+Section: System
+Description: AppStoreVn v3.2 Ban Chinh Thuc v5.2 (iOS 4.3-10 + iPad Icons/Guide/Welcome Official) - bo dang nhap, tat thong bao loi, gop phien ban & tu dong nhan dien iOS.
+Author: AppStoreVn Revived
+Name: AppStoreVn Revived
+
+
+
+Package: vn.appstore.revived
 Version: 3.2-13
 Architecture: iphoneos-arm
 Maintainer: phucnguyenvlog
@@ -109745,6 +109762,7 @@ Section: Tweak
 Description: Fix login the AppStore for iOS 5 and older
 Author: nekokawa
 Name: StoreLoginFix
+
 
 
 
