@@ -11875,7 +11875,8 @@ Size: 4464
 MD5sum: f57700c1a0b1e87f37f76da46edbb0f4
 SHA1: 21aab26769e5d15fddbc86ddced99cf64fbc7bdc
 SHA256: 9d979a6bb89e306926e5dcd2994969881b2bb134e134c2c131079045975b1cad
-Section: TweaksIcon: https://jtisvn.github.io/sectionIcons/Caidat.png
+Section: Tweaks
+Icon: https://jtisvn.github.io/sectionIcons/Caidat.png
 Description: Crack các tinh chỉnh của Limneos bởi CBZ. Compiled using NewABI
 Author: CBZ
 Name: Limneos Crack (Rootless)
@@ -16108,7 +16109,8 @@ Sileodepiction: https://jtisvn.github.io/sileodepictions/Switchthemes.json
 
 Package: com.jtis.systeminfo
 Version: 2.7.2-2
-Architecture: iphoneos-arm64Author: ARX8x
+Architecture: iphoneos-arm64
+Author: ARX8x
 Maintainer: JTISVN Repo
 Depends: mobilesubstrate
 Filename: kho-phu-11/com.jtis.systeminfo_2.7.2-2_iphoneos-arm64.deb
@@ -16119,7 +16121,8 @@ SHA256: a4f0a39b9641a8a0032f890a7a22d4ce750510e01015a9cb18b9a6325b2fe80c
 Description: Thông tin hệ thống trong ứng dụng Cài đặt > Chung > Giới thiệu và các phần khác. Đặt boot-nonce, lưu shsh, thông tin pin, v.v.
 Depiction: https://jtisvn.github.io/depictions/SystemInfo.html
 Icon: https://jtisvn.github.io/sectionIcons/SystemInfo.png
-Name: System Info (Rootless)Section: Tweaks
+Name: System Info (Rootless)
+Section: Tweaks
 Sileodepiction: https://jtisvn.github.io/sileodepictions/SystemInfo.json
 
 Package: com.jtis.systeminfo
@@ -21174,7 +21177,8 @@ SHA256: e8472ab1c707ab1115a26e7da7732475c594c5b055e0ea19b155ee65beed2b0c
 Section: Tweaks
 Description: A recreation of Liquid Glass
 Author: MTAC
-Depiction: http://jtisvn.github.io/depiction/Vitreux.htmlDepends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Depiction: http://jtisvn.github.io/depiction/Vitreux.html
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Icon: https://jtisvn.github.io/sectionIcons/Vitreux.png
 Name: Vitreux (Rootless)
 Sileodepiction: https://jtisvn.github.io/sileodepictions/Vitreux.json
@@ -21193,7 +21197,8 @@ SHA256: 13ef24ce5062a26d43be5785148aeee7ef2702e1400321728de43022188b3804
 Section: Tweaks
 Description: A recreation of Liquid Glass
 Author: MTAC
-Depiction: http://jtisvn.github.io/depiction/Vitreux.htmlDepends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Depiction: http://jtisvn.github.io/depiction/Vitreux.html
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
 Icon: https://jtisvn.github.io/sectionIcons/Vitreux.png
 Name: Vitreux (Roothide)
 Sileodepiction: https://jtisvn.github.io/sileodepictions/Vitreux.json
@@ -109784,7 +109789,7 @@ Package: vn.iossp.itunesstorex
 Version: 2.5
 Architecture: iphoneos-arm
 Maintainer: iOSSupport <iossp@hotmail.com>
-Depends: mobilesubstrate, firmware(<==7.9), vn.iossp.iconrepo
+Depends: mobilesubstrate, firmware(<=7.9), vn.iossp.iconrepo
 Filename: kho-phu-10/vn.iossp.itunesstorex_2.5_iphoneos-arm.deb
 Size: 111886
 MD5sum: 6f6d5e66c1f142311cdd3012425515d3
