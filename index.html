@@ -162,6 +162,44 @@
             font-size: 8px; padding: 1px 3px; 
             border-radius: 3px; -webkit-border-radius: 3px;
         }
+        .new-tag {
+            color: #fff; background-color: #e53935; font-weight: bold; margin-left: 4px;
+            font-size: 9px; padding: 1px 5px;
+            border-radius: 3px; -webkit-border-radius: 3px;
+        }
+        .ios-tag {
+            display: inline-block;
+            color: #1b5e20; background-color: #e8f5e9; border: 1px solid #81c784;
+            font-weight: bold; font-size: 11px; padding: 1px 6px; margin-top: 2px;
+            border-radius: 4px; -webkit-border-radius: 4px;
+        }
+        .appvn-featured {
+            border: 2px solid #2e7d32;
+            box-shadow: 0 3px 10px rgba(46, 125, 50, 0.28);
+            -webkit-box-shadow: 0 3px 10px rgba(46, 125, 50, 0.28);
+            margin-bottom: 20px;
+        }
+        .appvn-banner {
+            background: -webkit-linear-gradient(top, #56c959 0%, #2e9e33 50%, #248429 51%, #2e9e33 100%);
+            background: linear-gradient(to bottom, #56c959 0%, #2e9e33 50%, #248429 51%, #2e9e33 100%);
+            color: #ffffff;
+            padding: 11px 15px;
+            border-bottom: 1px solid #1b5e20;
+            text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.45);
+        }
+        .appvn-banner-title {
+            font-size: 16px; font-weight: bold; margin: 0 0 2px 0;
+        }
+        .appvn-banner-sub {
+            font-size: 12px; opacity: 0.95; margin: 0;
+        }
+        .appvn-featured .app-item {
+            background: -webkit-linear-gradient(top, #ffffff 0%, #f5fbf5 100%);
+            background: linear-gradient(to bottom, #ffffff 0%, #f5fbf5 100%);
+        }
+        .appvn-featured .app-item:last-child {
+            border-bottom: none;
+        }
 
         /* Nút Cài đặt trực tiếp (OTA - Xanh dương) */
         .btn-install { 
@@ -204,6 +242,14 @@
         </div>
     </div>
 
+    <div class="group appvn-featured">
+        <div class="appvn-banner">
+            <div class="appvn-banner-title">★ KHO ỨNG DỤNG APPVN — MỚI RA MẮT ★</div>
+            <div class="appvn-banner-sub">Cài đặt trực tiếp (OTA) hoặc tải file IPA cho iOS 4.3 trở lên</div>
+        </div>
+        <div id="appvn-container"></div>
+    </div>
+
     <div class="section-label">THÊM VÀO TRÌNH QUẢN LÝ GÓI</div>
     <div class="group">
         <a href="cydia://url/https://cydia.saurik.com/api/share#?source=https://phucnguyenvlog.pages.dev/" class="list-item">Thêm Nguồn vào Cydia</a>
@@ -234,6 +280,60 @@
             content.style.display = "block";
         }
     }
+
+    var appvnData = [
+        {
+            "name": "AppStoreVn 3.2",
+            "version": "3.2 (Cloud v20.0)",
+            "compat": "Dành cho iOS 4.3 trở lên",
+            "icon": "https://phucnguyenvlog.pages.dev/appvn/icons/AppStoreVn_3.2.png",
+            "stars": "★★★★★",
+            "plistUrl": "https://phucnguyenvlog.pages.dev/appvn/plist/AppStoreVn_3.2.plist",
+            "ipaUrl": "https://raw.githubusercontent.com/phucnguyenvlog/app/main/app/AppStoreVn_3.2_Cloud_v20.0.ipa"
+        },
+        {
+            "name": "AppVN 4.4.1",
+            "version": "4.4.1 (Cloud v20.0)",
+            "compat": "Dành cho iOS 6 trở lên",
+            "icon": "https://phucnguyenvlog.pages.dev/appvn/icons/AppVN_4.4.1.png",
+            "stars": "★★★★★",
+            "plistUrl": "https://phucnguyenvlog.pages.dev/appvn/plist/AppVN_4.4.1.plist",
+            "ipaUrl": "https://raw.githubusercontent.com/phucnguyenvlog/app/main/app/AppVN_4.4.1_Cloud_v20.0.ipa"
+        },
+        {
+            "name": "AppVN 5.2.0",
+            "version": "5.2.0 (Cloud v20.0)",
+            "compat": "Dành cho iOS 7 trở lên",
+            "icon": "https://phucnguyenvlog.pages.dev/appvn/icons/AppVN_5.2.0.png",
+            "stars": "★★★★★",
+            "plistUrl": "https://phucnguyenvlog.pages.dev/appvn/plist/AppVN_5.2.0.plist",
+            "ipaUrl": "https://raw.githubusercontent.com/phucnguyenvlog/app/main/app/AppVN_5.2.0_Cloud_v20.0.ipa"
+        }
+    ];
+
+    var appvnContainer = document.getElementById('appvn-container');
+    var appvnHtml = "";
+    for (var k = 0; k < appvnData.length; k++) {
+        var vApp = appvnData[k];
+        var vInstallLink = 'itms-services://?action=download-manifest&url=' + encodeURI(vApp.plistUrl);
+
+        appvnHtml += '<div class="app-item">' +
+                     '<div class="app-icon-cell">' +
+                     '<div class="app-icon" style="background-image: url(\'' + vApp.icon + '\');"></div>' +
+                     '</div>' +
+                     '<div class="app-info-cell">' +
+                     '<div class="app-title">' + vApp.name + ' <span class="new-tag">MỚI</span></div>' +
+                     '<div class="app-version">Phiên bản ' + vApp.version + '</div>' +
+                     '<div><span class="ios-tag">' + vApp.compat + '</span></div>' +
+                     '<div class="app-rating">' + vApp.stars + ' <span class="vip-tag">HOT</span></div>' +
+                     '</div>' +
+                     '<div class="btn-actions-cell">' +
+                     '<a href="' + vInstallLink + '" class="btn-install">Cài đặt</a>' +
+                     '<a href="' + vApp.ipaUrl + '" class="btn-download">Tải IPA</a>' +
+                     '</div>' +
+                     '</div>';
+    }
+    appvnContainer.innerHTML = appvnHtml;
 
     var repoData = {
         "5": {
