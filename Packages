@@ -1,3 +1,107 @@
+Package: vn.phucnguyenvlog.appvn261
+Version: 2.6.1-220
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 1432
+Conflicts: vn.gsm.appstorevn4x, com.install0us.app
+Replaces: vn.gsm.appstorevn4x, com.install0us.app
+Filename: kho-phu-12/AppStoreVN_2.6.1_iOS4_Cloud_v22.0.deb
+Size: 692054
+MD5sum: 8e40c29d5a289f185fc339d2353bd8d9
+SHA1: c45daa456e56deabbf377b3c583b09bac822a920
+SHA256: e3906195df6091ed0b660276308e48bf0ef640c430e2252b278d9f687d4b0ece
+Section: System
+Description: AppStoreVN 2.6.1 cho iOS 4 - Server phucnguyenvlog, 64000+ IPA, chon phien ban, kho Phim IPTV rieng tung may
+Author: Phuc Nguyen Vlog
+Name: AppStoreVN 2.6.1 (iOS 4)
+
+Package: vn.phucnguyenvlog.appvn262
+Version: 2.6.2-220
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 1432
+Conflicts: vn.gsm.appstorevn5x, com.install0us.app
+Replaces: vn.gsm.appstorevn5x, com.install0us.app
+Filename: kho-phu-12/AppStoreVN_2.6.2_iOS5_Cloud_v22.0.deb
+Size: 692054
+MD5sum: ecdc1b9280bde26c8b1fe723e356abbb
+SHA1: f5e6d4f6e6acfc41bc81e7beaa7c0f788e71db9b
+SHA256: b6e86f2a1e31affafd8804d8004c6311d3485f6dcdc5e96847794b7ec8747906
+Section: System
+Description: AppStoreVN 2.6.2 cho iOS 5 - Server phucnguyenvlog, 64000+ IPA, chon phien ban, kho Phim IPTV rieng tung may
+Author: Phuc Nguyen Vlog
+Name: AppStoreVN 2.6.2 (iOS 5)
+
+Package: vn.phucnguyenvlog.appvn306
+Version: 3.0.6-220
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 1432
+Conflicts: vn.gsm.appstorevn, vn.gsm.appstorevn3x, com.install0us.app
+Replaces: vn.gsm.appstorevn, vn.gsm.appstorevn3x, com.install0us.app
+Filename: kho-phu-12/AppStoreVN_3.0.6_iOS3-4_Cloud_v22.0.deb
+Size: 692062
+MD5sum: b46caccdb914978493f23a046d63916b
+SHA1: 1fac7319e6bddefc8b280edf24c312853f30a812
+SHA256: a86c9878fa98097b45b20c5950ca53ec23b3133e9b6d769e249e0bfa8533d1e2
+Section: System
+Description: AppStoreVN 3.0.6 cho iOS 3 & iOS 4 - Server phucnguyenvlog, 64000+ IPA, chon phien ban, kho Phim IPTV rieng tung may
+Author: Phuc Nguyen Vlog
+Name: AppStoreVN 3.0.6 (iOS 3-4)
+
+Package: vn.phucnguyenvlog.appvn32
+Version: 3.2-220
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 23154
+Conflicts: vn.appstore.revived
+Replaces: vn.appstore.revived
+Filename: kho-phu-12/AppStoreVn_3.2_Cloud_v22.0.deb
+Size: 20049844
+MD5sum: 7c9749973868aed8a04f2183837a0e78
+SHA1: 56ce524bd2977a38016df1edea5e56ce045f4bd5
+SHA256: cac8290e2fc6f00bc94281f668f5badad2fa4abcd29ef313a97d08f870b775f1
+Section: System
+Description: AppStoreVn v3.2 Chinh Thuc - Server phucnguyenvlog, tim kiem dung kho Phim/IPA, IPTV rieng tung may
+Author: Phuc Nguyen Vlog
+Name: AppStoreVn 3.2
+
+Package: vn.phucnguyenvlog.appvn441
+Version: 4.4.1-220
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 8816
+Conflicts: fun.tuanem.appvn.revived, fun.tuanem.appvn
+Replaces: fun.tuanem.appvn.revived, fun.tuanem.appvn
+Filename: kho-phu-12/AppVN_4.4.1_Cloud_v22.0.deb
+Size: 7633960
+MD5sum: 26a412398230ec2b88c9b4989be12b42
+SHA1: 08dbc576275cca75b11430316ac9acb1ee6610f0
+SHA256: b77d9ec9f6ea4bef041720f17cdce4c3cd89a66f6717c3ce2d9e161f9aa357d4
+Section: System
+Description: AppVN 4.4.1 Chinh Thuc - Server phucnguyenvlog, tim kiem & de xuat dung kho Phim/IPA, IPTV rieng tung may
+Author: Phuc Nguyen Vlog
+Name: AppVN 4.4.1
+
+Package: vn.phucnguyenvlog.appvn520
+Version: 5.2.0-220
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 57128
+Conflicts: ios.com.appvn.revived
+Replaces: ios.com.appvn.revived
+Filename: kho-phu-12/AppVN_5.2.0_Cloud_v22.0.deb
+Size: 34809394
+MD5sum: b0449a041056f84e8cd68f85a0b2e8d2
+SHA1: 41e4e68f0456dae33f5619b75ef4974a22ca0926
+SHA256: a3ccd825bc5c1eed699c87432904fce83710821eba0b2be99f0b04828f1fb4b5
+Section: System
+Description: AppVN 5.2.0 Universal FAT Chinh Thuc - Server phucnguyenvlog, tim kiem dung kho Phim/IPA, chon phien ban chuan
+Author: Phuc Nguyen Vlog
+Name: AppVN 5.2.0
+
+
+
 Package: vn.phucnguyenvlog.appvn32
 Version: 3.2-210
 Architecture: iphoneos-arm
@@ -109650,6 +109754,7 @@ Section: Tweak
 Description: Fix login the AppStore for iOS 5 and older
 Author: nekokawa
 Name: StoreLoginFix
+
 
 
 
