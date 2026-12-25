@@ -1,3 +1,56 @@
+Package: vn.phucnguyenvlog.appvn32
+Version: 3.2-210
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 23154
+Conflicts: vn.appstore.revived
+Replaces: vn.appstore.revived
+Filename: kho-phu-12/AppStoreVn_3.2_Cloud_v21.0.deb
+Size: 20049868
+MD5sum: afbe10bf64e0a1873c9950ea23a8ff1f
+SHA1: 1bb2ea7b904137557cf062a841f3b76e740e1674
+SHA256: 971ddd20395b039bfac402a171af1a470fa22d0b6631613ff496915880298427
+Section: System
+Description: AppStoreVn v3.2 Chinh Thuc - Server phucnguyenvlog, tim kiem dung kho Phim/IPA, IPTV rieng tung may
+Author: Phuc Nguyen Vlog
+Name: AppStoreVn 3.2
+
+Package: vn.phucnguyenvlog.appvn441
+Version: 4.4.1-210
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 8816
+Conflicts: fun.tuanem.appvn.revived, fun.tuanem.appvn
+Replaces: fun.tuanem.appvn.revived, fun.tuanem.appvn
+Filename: kho-phu-12/AppVN_4.4.1_Cloud_v21.0.deb
+Size: 7633974
+MD5sum: 8e011ab14b0e7d436b8fab80d1294c87
+SHA1: 8c779195601c501904031b2be2ab9c2a21b1b80a
+SHA256: 50ae4c2450bd9e14a94bf91cc335d025e385dc627b01aa151a2f605aea639484
+Section: System
+Description: AppVN 4.4.1 Chinh Thuc - Server phucnguyenvlog, tim kiem & de xuat dung kho Phim/IPA, IPTV rieng tung may
+Author: Phuc Nguyen Vlog
+Name: AppVN 4.4.1
+
+Package: vn.phucnguyenvlog.appvn520
+Version: 5.2.0-210
+Architecture: iphoneos-arm
+Maintainer: Phuc Nguyen Vlog
+Installed-Size: 57129
+Conflicts: ios.com.appvn.revived
+Replaces: ios.com.appvn.revived
+Filename: kho-phu-12/AppVN_5.2.0_Cloud_v21.0.deb
+Size: 34809544
+MD5sum: c5d84af48a887fef05ab2d14940149a3
+SHA1: fe20aabb47d22a8902ab77ad5b78324e5dc67177
+SHA256: 8aebeffe033230782dec55774ad5727ec215c9eb8f31c39babf95ccf657da9d8
+Section: System
+Description: AppVN 5.2.0 Universal FAT Chinh Thuc - Server phucnguyenvlog, tim kiem dung kho Phim/IPA, chon phien ban chuan
+Author: Phuc Nguyen Vlog
+Name: AppVN 5.2.0
+
+
+
 Package: fun.tuanem.appvn.revived
 Version: 4.4.1-210
 Architecture: iphoneos-arm
@@ -109861,6 +109914,7 @@ Section: Tweak
 Description: Fix login the AppStore for iOS 5 and older
 Author: nekokawa
 Name: StoreLoginFix
+
 
 
 
