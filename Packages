@@ -1,3 +1,50 @@
+Package: fun.tuanem.appvn.revived
+Version: 4.4.1-200
+Architecture: iphoneos-arm
+Maintainer: phucnguyenvlog
+Installed-Size: 8816
+Filename: kho-phu-12/AppVN_4.4.1_Cloud_v20.0.deb
+Size: 7634072
+MD5sum: a01146fbd03f057cc0392e6b9d0e071c
+SHA1: e58061aa041a6021c3f76cbd5b9328a9fb0063c3
+SHA256: 8ae7374f8a50b5741fec2b891dca3c62fb3e81ad5a6082c3c380d8b0d8d2f8b2
+Section: System
+Description: AppVN 4.4.1 Chính Thức (IPTV riêng từng máy + Fix tìm kiếm phim/IPTV + Nút 'Xem phim')
+Author: AppVN Revived
+Name: AppVN 4.4.1 Revived
+
+Package: ios.com.appvn.revived
+Version: 5.2.0-200
+Architecture: iphoneos-arm
+Maintainer: phucnguyenvlog
+Installed-Size: 57129
+Filename: kho-phu-12/AppVN_5.2.0_Cloud_v20.0.deb
+Size: 34809504
+MD5sum: ff2ed14863302c254b4ac32c16f75382
+SHA1: 07ab00baf38f7d777a3f5928b19edf362b44daff
+SHA256: ba49f4f41d5db32fd0fe9fd21f6c0722652f3a27884de025d98962c660d344f7
+Section: System
+Description: AppVN 5.2.0 Universal FAT Chính Thức (IPTV riêng từng máy + Kho Phim + Chọn phiên bản chuẩn)
+Author: AppVN Revived
+Name: AppVN 5.2.0 Revived
+
+Package: vn.appstore.revived
+Version: 3.2-200
+Architecture: iphoneos-arm
+Maintainer: phucnguyenvlog
+Installed-Size: 23154
+Filename: kho-phu-12/AppStoreVn_3.2_Cloud_v20.0.deb
+Size: 20050014
+MD5sum: e93fe7f19aa11c116159c34b419ff420
+SHA1: 1cddd25424519a2ba47e3d2a5df7b30b760607e4
+SHA256: a8e9a0d1268fe120f1bd692bff2dd2e65cf4ddc46912d2924fef61594d24ebe2
+Section: System
+Description: AppStoreVn v3.2 Chính Thức (IPTV riêng từng máy + Fix tìm kiếm phim + Fix xem IPTV HLS iOS 5)
+Author: AppVN Revived
+Name: AppStoreVn 3.2 Revived
+
+
+
 Package: vn.appstore.revived
 Version: 3.2-14
 Architecture: iphoneos-arm
@@ -109762,6 +109809,7 @@ Section: Tweak
 Description: Fix login the AppStore for iOS 5 and older
 Author: nekokawa
 Name: StoreLoginFix
+
 
 
 
