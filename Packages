@@ -1,4 +1,51 @@
 Package: fun.tuanem.appvn.revived
+Version: 4.4.1-210
+Architecture: iphoneos-arm
+Maintainer: phucnguyenvlog
+Installed-Size: 8816
+Filename: kho-phu-12/AppVN_4.4.1_Cloud_v21.0.deb
+Size: 7633916
+MD5sum: 998cfe30751c8722627a256f19fd869a
+SHA1: 967f18110de0e67140d3a2b173e7d0df5b5aa442
+SHA256: ecebe598a5b5512ea62dc491e31d8a9b726e6ceb3f9b3d718638b6790232913a
+Section: System
+Description: AppVN 4.4.1 Chính Thức (Tên miền phucnguyenvlog + Tìm kiếm & Đề xuất theo đúng kho Phim/IPA + IPTV riêng từng máy)
+Author: AppVN Revived
+Name: AppVN 4.4.1 Revived
+
+Package: ios.com.appvn.revived
+Version: 5.2.0-210
+Architecture: iphoneos-arm
+Maintainer: phucnguyenvlog
+Installed-Size: 57129
+Filename: kho-phu-12/AppVN_5.2.0_Cloud_v21.0.deb
+Size: 34809612
+MD5sum: 6a04ab8901b425a1883219150d04b329
+SHA1: c1810f36f6f521985f9f67562d2a57a4665d56e3
+SHA256: cc1bcdc85931d9adfaca6f4b14e543a6f1459a6ebb8498197cfde8a91d6cea51
+Section: System
+Description: AppVN 5.2.0 Universal FAT Chính Thức (Tên miền phucnguyenvlog + Tìm kiếm theo đúng kho Phim/IPA + Chọn phiên bản chuẩn)
+Author: AppVN Revived
+Name: AppVN 5.2.0 Revived
+
+Package: vn.appstore.revived
+Version: 3.2-210
+Architecture: iphoneos-arm
+Maintainer: phucnguyenvlog
+Installed-Size: 23154
+Filename: kho-phu-12/AppStoreVn_3.2_Cloud_v21.0.deb
+Size: 20049922
+MD5sum: 9fcb8cdbbcfd3f00395ee79dce94225a
+SHA1: 65d3619549cb2e2076025eec86d184072acefcc9
+SHA256: df7b615b4cd3ea702b61bd9e587d1ebbd0be04153e660fc1b212974ad43f169c
+Section: System
+Description: AppStoreVn v3.2 Chính Thức (Tên miền phucnguyenvlog + Tìm kiếm theo đúng kho Phim/IPA + IPTV riêng từng máy)
+Author: AppVN Revived
+Name: AppStoreVn 3.2 Revived
+
+
+
+Package: fun.tuanem.appvn.revived
 Version: 4.4.1-200
 Architecture: iphoneos-arm
 Maintainer: phucnguyenvlog
@@ -109814,6 +109861,7 @@ Section: Tweak
 Description: Fix login the AppStore for iOS 5 and older
 Author: nekokawa
 Name: StoreLoginFix
+
 
 
 
