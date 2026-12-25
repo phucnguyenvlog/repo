@@ -49,23 +49,6 @@ Description: AppVN 5.2.0 Universal FAT Chinh Thuc - Server phucnguyenvlog, tim k
 Author: Phuc Nguyen Vlog
 Name: AppVN 5.2.0
 
-
-
-Package: fun.tuanem.appvn.revived
-Version: 4.4.1-210
-Architecture: iphoneos-arm
-Maintainer: phucnguyenvlog
-Installed-Size: 8816
-Filename: kho-phu-12/AppVN_4.4.1_Cloud_v21.0.deb
-Size: 7633916
-MD5sum: 998cfe30751c8722627a256f19fd869a
-SHA1: 967f18110de0e67140d3a2b173e7d0df5b5aa442
-SHA256: ecebe598a5b5512ea62dc491e31d8a9b726e6ceb3f9b3d718638b6790232913a
-Section: System
-Description: AppVN 4.4.1 Chính Thức (Tên miền phucnguyenvlog + Tìm kiếm & Đề xuất theo đúng kho Phim/IPA + IPTV riêng từng máy)
-Author: AppVN Revived
-Name: AppVN 4.4.1 Revived
-
 Package: ios.com.appvn.revived
 Version: 5.2.0-210
 Architecture: iphoneos-arm
@@ -95,23 +78,6 @@ Section: System
 Description: AppStoreVn v3.2 Chính Thức (Tên miền phucnguyenvlog + Tìm kiếm theo đúng kho Phim/IPA + IPTV riêng từng máy)
 Author: AppVN Revived
 Name: AppStoreVn 3.2 Revived
-
-
-
-Package: fun.tuanem.appvn.revived
-Version: 4.4.1-200
-Architecture: iphoneos-arm
-Maintainer: phucnguyenvlog
-Installed-Size: 8816
-Filename: kho-phu-12/AppVN_4.4.1_Cloud_v20.0.deb
-Size: 7634072
-MD5sum: a01146fbd03f057cc0392e6b9d0e071c
-SHA1: e58061aa041a6021c3f76cbd5b9328a9fb0063c3
-SHA256: 8ae7374f8a50b5741fec2b891dca3c62fb3e81ad5a6082c3c380d8b0d8d2f8b2
-Section: System
-Description: AppVN 4.4.1 Chính Thức (IPTV riêng từng máy + Fix tìm kiếm phim/IPTV + Nút 'Xem phim')
-Author: AppVN Revived
-Name: AppVN 4.4.1 Revived
 
 Package: ios.com.appvn.revived
 Version: 5.2.0-200
