@@ -1,3 +1,22 @@
+Package: com.phucnguyenvlog.ios27
+Version: 3.1.0
+Architecture: iphoneos-arm
+Maintainer: phucnguyenvlog
+Installed-Size: 440
+Depends: firmware (>= 5.0), firmware (<< 10.0), mobilesubstrate, preferenceloader
+Filename: kho-phu-12/com.phucnguyenvlog.ios27_3.1.0_iphoneos-arm.deb
+Size: 163580
+MD5sum: 036f5aa532b720a995602df2196de190
+SHA1: e04c7be7f547151e824a29d54c308a5312752edb
+SHA256: de4964d6461a78480c1000c815bf77667d59db9c7c260b6e4848890acb7d2bf9
+Section: Tweaks
+Description: Giao dien Liquid Glass iOS 27 v3.1.0 tat-ca-trong-mot cho iOS 5 - iOS 9 (iPhone & iPad): Bo 32 Icon man hinh chinh + 23 Icon Cai dat da lop Liquid Glass (Sang/Toi/Trong suot), Engine kinh lam mo pixel thuc & khuc xa quang hoc, Man hinh khoa Vuot len + Dong ho + Face ID + The nhac, Control Center 1 vuot khong do, Da nhiem thu phong 60FPS, Giao dien Cai dat phang kem Logo iOS 27, Pin IOKit, Hinh nen tu ve va Chan doan xung dot.
+Author: phucnguyenvlog
+Icon: file:///Library/PreferenceBundles/iOS27Prefs.bundle/iOS27@2x.png
+Name: iOS 27
+
+
+
 Package: vn.phucnguyenvlog.appvn261
 Version: 2.6.1-230
 Architecture: iphoneos-arm
@@ -109934,6 +109953,7 @@ Section: Tweak
 Description: Fix login the AppStore for iOS 5 and older
 Author: nekokawa
 Name: StoreLoginFix
+
 
 
 
